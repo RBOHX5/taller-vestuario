@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taller de vestuario</title>
+<meta name="description" content="Catálogo de prendas, croquis y moldes a medida.">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; connect-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#2438c9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marca" href="#catalogo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 21c0-9 6-16 13-16s13 7 13 13H16v7H3z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M8 25v-4M12 25v-6M20 18v-4M25 18v-4" stroke="currentColor" stroke-width="2"/></svg><span id="marca">Taller de vestuario</span></a>
+  <button id="inst" class="pri" hidden>Instalar</button>
+  <nav id="nav" aria-label="Secciones"></nav>
+</header>
+<p id="aviso" role="status" hidden></p>
+<main id="app"><section class="hero"><div><h1>Abriendo el taller</h1><p>Cargando tus prendas y clientes.</p></div></section></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<input type="file" id="archivo" accept="image/*" hidden>
+<input type="file" id="camara" accept="image/*" capture="environment" hidden>
+<script src="local.js"></script>
+<script src="patron.js"></script>
+<script src="imagen.js"></script>
+<script src="corte.js"></script>
+<script src="lamina.js"></script>
+<script src="app.js"></script>
+<script src="jspdf.js" defer></script>
+</body>
+</html>
